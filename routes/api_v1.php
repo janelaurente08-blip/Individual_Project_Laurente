@@ -16,4 +16,6 @@ Route::middleware('auth:api')->group(function () {
     Route::apiResource('products', ProductController::class)->only(['index']);
 });
 
+Route::apiResource('products', ProductController::class)->only(['index','show']);
+
 
