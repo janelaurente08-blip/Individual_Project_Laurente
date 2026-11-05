@@ -6,6 +6,7 @@ use App\Models\Product;
 use Illuminate\Http\Request;
 use App\Http\Resources\V1\ProductResource;
 use App\Http\Filters\V1\ProductFilter;
+use App\Http\Requests\Api\V1\StoreProductRequest;
 
 class ProductController extends APIController
 {
@@ -23,6 +24,11 @@ class ProductController extends APIController
             return new ProductResource($product->load('author'));
         }
         return new ProductResource($product);
+    }
+
+    public function store(StoreProductRequest $request)
+    {
+        return new ProductResource(Product::create($request->mappedAttributes()));
     }
 
     
