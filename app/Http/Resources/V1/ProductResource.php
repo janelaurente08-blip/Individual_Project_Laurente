@@ -20,7 +20,7 @@ class ProductResource extends JsonResource
 
             'attributes' => [
                 'product' => $this->product,
-                'description' => $this->description,
+                'description' => $this->when(!$request->routeIs(['products.index','users.products.index']), $this->description),
                 'status' => $this->status,
                 'created_at' => $this->created_at,
                 'updated_at' => $this->updated_at,
@@ -31,6 +31,11 @@ class ProductResource extends JsonResource
                     'data' => [
                         'type' => 'user',
                         'id' => $this->user_id,
+                    ],
+                    'links' => [
+                        'self' => route('authors.show', [
+                            'author' => $this->user_id
+                        ]),
                     ],
                 ],
             ],
