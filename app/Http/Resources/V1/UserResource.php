@@ -28,7 +28,9 @@ class UserResource extends JsonResource
                 ]),
                 
             ],
-
+            'includes' => [
+                'products' => ProductResource::collection($this->whenLoaded('products')),
+            ],
             'links' => [
                 'self' => route('authors.show', [
                     'author' => $this->id
