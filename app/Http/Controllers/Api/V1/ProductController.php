@@ -47,8 +47,13 @@ class ProductController extends APIController
 
     public function update(UpdateProductRequest $request, Product $product)
     {
-        $product->update($request->mappedAttributes());
-        return new ProductResource($product);
+        // $isAble = $this->isAble('update', $product);
+        if($this->isAble('update', $product))
+        {
+            $product->update($request->mappedAttributes());
+            return new ProductResource($product);
+        }
+        return $this->notAuthorized('You are not authorized to update the resource.');
     }
 
     
