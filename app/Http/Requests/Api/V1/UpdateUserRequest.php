@@ -16,7 +16,7 @@ class UpdateUserRequest extends BaseUserRequest
     {
         return [
             'data.attributes.name' => ['sometimes', 'string'],
-            'data.attribute.email' => ['sometimes', 'string', Rule::unique('users','email')->ignore($this->route('user'))],
+            'data.attribute.email' => ['sometimes', 'email', Rule::unique('users','email')->ignore($this->route('user'))],
             'data.attributes.isManager' => ['sometimes', 'boolean'],
             'data.attributes.password' => ['sometimes', 'string', 'min:8']
         ];

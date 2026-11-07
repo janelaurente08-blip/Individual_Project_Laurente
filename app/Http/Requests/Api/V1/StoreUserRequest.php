@@ -25,7 +25,7 @@ class StoreUserRequest extends BaseUserRequest
             'data' => ['required', 'array'],
             'data.attributes' => ['required', 'array'],
             'data.attributes.name' => ['required', 'string'],
-            'data.attributes.email' => ['required', 'email', 'unique:email, users'],
+            'data.attributes.email' => ['required', 'email', 'unique:users,email'],
             'data.attributes.isManager' => ['required', 'boolean'],
             'data.attributes.password' => ['required', 'string', 'min:8']
         ];

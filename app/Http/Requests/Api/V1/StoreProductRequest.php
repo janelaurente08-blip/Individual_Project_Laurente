@@ -25,14 +25,14 @@ class StoreProductRequest extends BaseProductRequest
         $userIdAttr = $this->routeIs('products.store') ? 'data.relationships.user.data.id' : 'user';
 
         $user = $this->user();
-        $userRule = ['required', 'integer','exists:users,id'];
+        $userRule = 'required|integer|exists:users,id';
         $rules =  [
             'data' => ['required', 'array'],
             'data.attributes' => ['required', 'array'],
             'data.attributes.product' => ['required', 'string'],
             'data.attributes.description' => ['required', 'string'],
             'data.attributes.status' => ['required', 'string', 'in:A,C,H,X'],
-            $userIdAttr => array_push($userRule,'size:'.$user->id)
+            $userIdAttr => $userRule.'size:'.$user->id
         ];
 
         if($user->tokenCan(Abilities::CreateProduct))
