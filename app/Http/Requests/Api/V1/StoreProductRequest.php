@@ -44,7 +44,7 @@ class StoreProductRequest extends BaseProductRequest
 
     protected function prepareForValidation(): void
     {
-        if($this->routeIs('user.products.store'))
+        if($this->routeIs('users.products.store'))
         {
             $this->merge([
                 'user' => $this->route('user')->getKey()
