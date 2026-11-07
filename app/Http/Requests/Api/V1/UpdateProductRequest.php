@@ -26,12 +26,12 @@ class UpdateProductRequest extends BaseProductRequest
             'data.attributes.product' => ['sometimes', 'string'],
             'data.attributes.description' => ['sometimes', 'string'],
             'data.attributes.status' => ['sometimes', 'string', 'in:A,C,H,X'],
-            'data.relationships.user.data.id' => ['sometimes', 'integer', 'exists:users,id']
+            'data.relationships.user.data.id' => 'prohibited'
         ];
 
-        if($this->user()->tokenCan(Abilities::UpdateOwnProduct))
+        if($this->user()->tokenCan(Abilities::UpdateProduct))
         {
-            $rules['data.relationships.user.data.id'] = 'prohibited';
+            $rules['data.relationships.user.data.id'] = ['sometimes', 'integer', 'exists:users,id'];
         }
     }
 }

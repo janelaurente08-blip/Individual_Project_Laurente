@@ -23,20 +23,21 @@ class StoreProductRequest extends BaseProductRequest
     public function rules(): array
     {
         $userIdAttr = $this->routeIs('products.store') ? 'data.relationships.user.data.id' : 'user';
+
+        $user = $this->user();
+        $userRule = ['required', 'integer','exists:users,id'];
         $rules =  [
             'data' => ['required', 'array'],
             'data.attributes' => ['required', 'array'],
             'data.attributes.product' => ['required', 'string'],
             'data.attributes.description' => ['required', 'string'],
             'data.attributes.status' => ['required', 'string', 'in:A,C,H,X'],
-            $userIdAttr => ['required', 'integer', 'exists:users,id']
+            $userIdAttr => array_push($userRule,'size:'.$user->id)
         ];
 
-        $user = $this->user();
-
-        if($user->tokenCan(Abilities::CreateOwnProduct))
+        if($user->tokenCan(Abilities::CreateProduct))
         {
-            array_push($rules[$userIdAttr],'size:'.$user->id);
+            $rules[$userIdAttr] = $userRule;
         }
 
         return $rules;
