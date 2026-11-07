@@ -1,0 +1,1957 @@
+name: Endpoints
+description: ''
+endpoints:
+  -
+    custom: []
+    httpMethods:
+      - POST
+    uri: api/v1/auth/register
+    metadata:
+      custom: []
+      groupName: Endpoints
+      groupDescription: ''
+      subgroup: ''
+      subgroupDescription: ''
+      title: ''
+      description: ''
+      authenticated: false
+      deprecated: false
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    cleanUrlParameters: []
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters:
+      name:
+        custom: []
+        name: name
+        description: 'Must not be greater than 255 characters.'
+        required: true
+        example: b
+        type: string
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      email:
+        custom: []
+        name: email
+        description: 'Must be a valid email address. Must not be greater than 255 characters.'
+        required: true
+        example: zbailey@example.net
+        type: string
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      password:
+        custom: []
+        name: password
+        description: 'Must be at least 8 characters.'
+        required: true
+        example: '-0pBNvYgxw'
+        type: string
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+    cleanBodyParameters:
+      name: b
+      email: zbailey@example.net
+      password: '-0pBNvYgxw'
+    fileParameters: []
+    responses: []
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+  -
+    custom: []
+    httpMethods:
+      - POST
+    uri: api/v1/auth/login
+    metadata:
+      custom: []
+      groupName: Endpoints
+      groupDescription: ''
+      subgroup: ''
+      subgroupDescription: ''
+      title: ''
+      description: ''
+      authenticated: false
+      deprecated: false
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    cleanUrlParameters: []
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters:
+      email:
+        custom: []
+        name: email
+        description: 'Must be a valid email address.'
+        required: true
+        example: gbailey@example.net
+        type: string
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      password:
+        custom: []
+        name: password
+        description: ''
+        required: true
+        example: '|]|{+-'
+        type: string
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+    cleanBodyParameters:
+      email: gbailey@example.net
+      password: '|]|{+-'
+    fileParameters: []
+    responses: []
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+  -
+    custom: []
+    httpMethods:
+      - GET
+    uri: api/v1/me
+    metadata:
+      custom: []
+      groupName: Endpoints
+      groupDescription: ''
+      subgroup: ''
+      subgroupDescription: ''
+      title: ''
+      description: ''
+      authenticated: false
+      deprecated: false
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    cleanUrlParameters: []
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters: []
+    cleanBodyParameters: []
+    fileParameters: []
+    responses:
+      -
+        custom: []
+        status: 401
+        content: '{"message":"Unauthenticated."}'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          access-control-allow-origin: '*'
+        description: null
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+  -
+    custom: []
+    httpMethods:
+      - POST
+    uri: api/v1/refresh
+    metadata:
+      custom: []
+      groupName: Endpoints
+      groupDescription: ''
+      subgroup: ''
+      subgroupDescription: ''
+      title: ''
+      description: ''
+      authenticated: false
+      deprecated: false
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    cleanUrlParameters: []
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters: []
+    cleanBodyParameters: []
+    fileParameters: []
+    responses: []
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+  -
+    custom: []
+    httpMethods:
+      - POST
+    uri: api/v1/logout
+    metadata:
+      custom: []
+      groupName: Endpoints
+      groupDescription: ''
+      subgroup: ''
+      subgroupDescription: ''
+      title: ''
+      description: ''
+      authenticated: false
+      deprecated: false
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    cleanUrlParameters: []
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters: []
+    cleanBodyParameters: []
+    fileParameters: []
+    responses: []
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+  -
+    custom: []
+    httpMethods:
+      - GET
+    uri: api/v1/products
+    metadata:
+      custom: []
+      groupName: Endpoints
+      groupDescription: ''
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'Display a listing of the resource.'
+      description: ''
+      authenticated: false
+      deprecated: false
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    cleanUrlParameters: []
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters: []
+    cleanBodyParameters: []
+    fileParameters: []
+    responses:
+      -
+        custom: []
+        status: 200
+        content: '{"data":[{"type":"product","id":1,"attributes":{"product":"asperiores officiis ab","status":"C","created_at":"2026-11-03T14:12:15.000000Z","updated_at":"2026-11-07T05:34:14.000000Z"},"relationships":{"author":{"data":{"type":"user","id":2},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/2"}}},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/products\/1"}},{"type":"product","id":2,"attributes":{"product":"blanditiis rerum amet","status":"C","created_at":"2026-11-03T14:12:15.000000Z","updated_at":"2026-11-03T14:12:15.000000Z"},"relationships":{"author":{"data":{"type":"user","id":4},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/4"}}},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/products\/2"}},{"type":"product","id":3,"attributes":{"product":"repellat quia laboriosam","status":"X","created_at":"2026-11-03T14:12:15.000000Z","updated_at":"2026-11-03T14:12:15.000000Z"},"relationships":{"author":{"data":{"type":"user","id":8},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/8"}}},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/products\/3"}},{"type":"product","id":4,"attributes":{"product":"quo qui dolor","status":"A","created_at":"2026-11-03T14:12:15.000000Z","updated_at":"2026-11-03T14:12:15.000000Z"},"relationships":{"author":{"data":{"type":"user","id":9},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/9"}}},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/products\/4"}},{"type":"product","id":5,"attributes":{"product":"at enim ut","status":"A","created_at":"2026-11-03T14:12:15.000000Z","updated_at":"2026-11-03T14:12:15.000000Z"},"relationships":{"author":{"data":{"type":"user","id":9},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/9"}}},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/products\/5"}},{"type":"product","id":6,"attributes":{"product":"quas qui ut","status":"X","created_at":"2026-11-03T14:12:15.000000Z","updated_at":"2026-11-03T14:12:15.000000Z"},"relationships":{"author":{"data":{"type":"user","id":5},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/5"}}},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/products\/6"}},{"type":"product","id":7,"attributes":{"product":"eligendi nobis qui","status":"A","created_at":"2026-11-03T14:12:15.000000Z","updated_at":"2026-11-03T14:12:15.000000Z"},"relationships":{"author":{"data":{"type":"user","id":5},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/5"}}},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/products\/7"}},{"type":"product","id":8,"attributes":{"product":"sit cumque voluptate","status":"X","created_at":"2026-11-03T14:12:15.000000Z","updated_at":"2026-11-03T14:12:15.000000Z"},"relationships":{"author":{"data":{"type":"user","id":6},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/6"}}},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/products\/8"}},{"type":"product","id":9,"attributes":{"product":"ut est beatae","status":"X","created_at":"2026-11-03T14:12:15.000000Z","updated_at":"2026-11-03T14:12:15.000000Z"},"relationships":{"author":{"data":{"type":"user","id":4},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/4"}}},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/products\/9"}},{"type":"product","id":10,"attributes":{"product":"id et cupiditate","status":"A","created_at":"2026-11-03T14:12:15.000000Z","updated_at":"2026-11-03T14:12:15.000000Z"},"relationships":{"author":{"data":{"type":"user","id":2},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/2"}}},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/products\/10"}},{"type":"product","id":11,"attributes":{"product":"quasi ea veniam","status":"X","created_at":"2026-11-03T14:12:15.000000Z","updated_at":"2026-11-03T14:12:15.000000Z"},"relationships":{"author":{"data":{"type":"user","id":4},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/4"}}},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/products\/11"}},{"type":"product","id":13,"attributes":{"product":"dolore nihil in","status":"H","created_at":"2026-11-03T14:12:15.000000Z","updated_at":"2026-11-03T14:12:15.000000Z"},"relationships":{"author":{"data":{"type":"user","id":1},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/1"}}},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/products\/13"}},{"type":"product","id":14,"attributes":{"product":"aut aliquid libero","status":"X","created_at":"2026-11-03T14:12:15.000000Z","updated_at":"2026-11-03T14:12:15.000000Z"},"relationships":{"author":{"data":{"type":"user","id":10},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/10"}}},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/products\/14"}},{"type":"product","id":15,"attributes":{"product":"suscipit aut eum","status":"A","created_at":"2026-11-03T14:12:15.000000Z","updated_at":"2026-11-03T14:12:15.000000Z"},"relationships":{"author":{"data":{"type":"user","id":9},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/9"}}},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/products\/15"}},{"type":"product","id":16,"attributes":{"product":"nesciunt aut earum","status":"A","created_at":"2026-11-03T14:12:15.000000Z","updated_at":"2026-11-03T14:12:15.000000Z"},"relationships":{"author":{"data":{"type":"user","id":2},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/2"}}},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/products\/16"}}],"links":{"first":"http:\/\/localhost:8000\/api\/v1\/products?page=1","last":"http:\/\/localhost:8000\/api\/v1\/products?page=21","prev":null,"next":"http:\/\/localhost:8000\/api\/v1\/products?page=2"},"meta":{"current_page":1,"from":1,"last_page":21,"links":[{"url":null,"label":"&laquo; Previous","page":null,"active":false},{"url":"http:\/\/localhost:8000\/api\/v1\/products?page=1","label":"1","page":1,"active":true},{"url":"http:\/\/localhost:8000\/api\/v1\/products?page=2","label":"2","page":2,"active":false},{"url":"http:\/\/localhost:8000\/api\/v1\/products?page=3","label":"3","page":3,"active":false},{"url":"http:\/\/localhost:8000\/api\/v1\/products?page=4","label":"4","page":4,"active":false},{"url":"http:\/\/localhost:8000\/api\/v1\/products?page=5","label":"5","page":5,"active":false},{"url":"http:\/\/localhost:8000\/api\/v1\/products?page=6","label":"6","page":6,"active":false},{"url":"http:\/\/localhost:8000\/api\/v1\/products?page=7","label":"7","page":7,"active":false},{"url":"http:\/\/localhost:8000\/api\/v1\/products?page=8","label":"8","page":8,"active":false},{"url":"http:\/\/localhost:8000\/api\/v1\/products?page=9","label":"9","page":9,"active":false},{"url":"http:\/\/localhost:8000\/api\/v1\/products?page=10","label":"10","page":10,"active":false},{"url":null,"label":"...","active":false},{"url":"http:\/\/localhost:8000\/api\/v1\/products?page=20","label":"20","page":20,"active":false},{"url":"http:\/\/localhost:8000\/api\/v1\/products?page=21","label":"21","page":21,"active":false},{"url":"http:\/\/localhost:8000\/api\/v1\/products?page=2","label":"Next &raquo;","page":2,"active":false}],"path":"http:\/\/localhost:8000\/api\/v1\/products","per_page":15,"to":15,"total":313}}'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          access-control-allow-origin: '*'
+        description: null
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+  -
+    custom: []
+    httpMethods:
+      - POST
+    uri: api/v1/products
+    metadata:
+      custom: []
+      groupName: Endpoints
+      groupDescription: ''
+      subgroup: ''
+      subgroupDescription: ''
+      title: ''
+      description: ''
+      authenticated: false
+      deprecated: false
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    cleanUrlParameters: []
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters:
+      data:
+        custom: []
+        name: data
+        description: ''
+        required: true
+        example: []
+        type: object
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.attributes:
+        custom: []
+        name: data.attributes
+        description: ''
+        required: true
+        example: []
+        type: object
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.attributes.product:
+        custom: []
+        name: data.attributes.product
+        description: ''
+        required: true
+        example: architecto
+        type: string
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.attributes.description:
+        custom: []
+        name: data.attributes.description
+        description: ''
+        required: true
+        example: 'Eius et animi quos velit et.'
+        type: string
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.attributes.status:
+        custom: []
+        name: data.attributes.status
+        description: ''
+        required: true
+        example: C
+        type: string
+        enumValues:
+          - A
+          - C
+          - H
+          - X
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.relationships.user.data:
+        custom: []
+        name: data.relationships.user.data
+        description: ''
+        required: false
+        example: []
+        type: object
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.relationships.user:
+        custom: []
+        name: data.relationships.user
+        description: ''
+        required: false
+        example: []
+        type: object
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.relationships:
+        custom: []
+        name: data.relationships
+        description: ''
+        required: false
+        example: []
+        type: object
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.relationships.user.data.id:
+        custom: []
+        name: data.relationships.user.data.id
+        description: 'Must match an existing stored value.'
+        required: true
+        example: 16
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+    cleanBodyParameters:
+      data:
+        attributes:
+          product: architecto
+          description: 'Eius et animi quos velit et.'
+          status: C
+        relationships:
+          user:
+            data:
+              id: 16
+    fileParameters: []
+    responses: []
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+  -
+    custom: []
+    httpMethods:
+      - GET
+    uri: 'api/v1/products/{id}'
+    metadata:
+      custom: []
+      groupName: Endpoints
+      groupDescription: ''
+      subgroup: ''
+      subgroupDescription: ''
+      title: ''
+      description: ''
+      authenticated: false
+      deprecated: false
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      id:
+        custom: []
+        name: id
+        description: 'The ID of the product.'
+        required: true
+        example: 1
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+    cleanUrlParameters:
+      id: 1
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters: []
+    cleanBodyParameters: []
+    fileParameters: []
+    responses:
+      -
+        custom: []
+        status: 200
+        content: '{"data":{"type":"product","id":1,"attributes":{"product":"asperiores officiis ab","description":"manager patch","status":"C","created_at":"2026-11-03T14:12:15.000000Z","updated_at":"2026-11-07T05:34:14.000000Z"},"relationships":{"author":{"data":{"type":"user","id":2},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/2"}}},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/products\/1"}}}'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          access-control-allow-origin: '*'
+        description: null
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+  -
+    custom: []
+    httpMethods:
+      - DELETE
+    uri: 'api/v1/products/{id}'
+    metadata:
+      custom: []
+      groupName: Endpoints
+      groupDescription: ''
+      subgroup: ''
+      subgroupDescription: ''
+      title: ''
+      description: ''
+      authenticated: false
+      deprecated: false
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      id:
+        custom: []
+        name: id
+        description: 'The ID of the product.'
+        required: true
+        example: 1
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+    cleanUrlParameters:
+      id: 1
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters: []
+    cleanBodyParameters: []
+    fileParameters: []
+    responses: []
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+  -
+    custom: []
+    httpMethods:
+      - PUT
+    uri: 'api/v1/products/{product_id}'
+    metadata:
+      custom: []
+      groupName: Endpoints
+      groupDescription: ''
+      subgroup: ''
+      subgroupDescription: ''
+      title: ''
+      description: ''
+      authenticated: false
+      deprecated: false
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      product_id:
+        custom: []
+        name: product_id
+        description: 'The ID of the product.'
+        required: true
+        example: 1
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+    cleanUrlParameters:
+      product_id: 1
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters:
+      data:
+        custom: []
+        name: data
+        description: ''
+        required: true
+        example: []
+        type: object
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.attributes:
+        custom: []
+        name: data.attributes
+        description: ''
+        required: true
+        example: []
+        type: object
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.attributes.product:
+        custom: []
+        name: data.attributes.product
+        description: ''
+        required: true
+        example: architecto
+        type: string
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.attributes.description:
+        custom: []
+        name: data.attributes.description
+        description: ''
+        required: true
+        example: 'Eius et animi quos velit et.'
+        type: string
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.attributes.status:
+        custom: []
+        name: data.attributes.status
+        description: ''
+        required: true
+        example: X
+        type: string
+        enumValues:
+          - A
+          - C
+          - H
+          - X
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.relationships:
+        custom: []
+        name: data.relationships
+        description: ''
+        required: true
+        example: []
+        type: object
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.relationships.user:
+        custom: []
+        name: data.relationships.user
+        description: ''
+        required: true
+        example: []
+        type: object
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.relationships.user.data:
+        custom: []
+        name: data.relationships.user.data
+        description: ''
+        required: true
+        example: []
+        type: object
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.relationships.user.data.id:
+        custom: []
+        name: data.relationships.user.data.id
+        description: 'Must match an existing stored value.'
+        required: true
+        example: 16
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+    cleanBodyParameters:
+      data:
+        attributes:
+          product: architecto
+          description: 'Eius et animi quos velit et.'
+          status: X
+        relationships:
+          user:
+            data:
+              id: 16
+    fileParameters: []
+    responses: []
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+  -
+    custom: []
+    httpMethods:
+      - PATCH
+    uri: 'api/v1/products/{product_id}'
+    metadata:
+      custom: []
+      groupName: Endpoints
+      groupDescription: ''
+      subgroup: ''
+      subgroupDescription: ''
+      title: ''
+      description: ''
+      authenticated: false
+      deprecated: false
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      product_id:
+        custom: []
+        name: product_id
+        description: 'The ID of the product.'
+        required: true
+        example: 1
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+    cleanUrlParameters:
+      product_id: 1
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters:
+      data.attributes:
+        custom: []
+        name: data.attributes
+        description: ''
+        required: false
+        example: []
+        type: object
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data:
+        custom: []
+        name: data
+        description: ''
+        required: false
+        example: []
+        type: object
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.attributes.product:
+        custom: []
+        name: data.attributes.product
+        description: ''
+        required: false
+        example: architecto
+        type: string
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.attributes.description:
+        custom: []
+        name: data.attributes.description
+        description: ''
+        required: false
+        example: 'Eius et animi quos velit et.'
+        type: string
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.attributes.status:
+        custom: []
+        name: data.attributes.status
+        description: ''
+        required: false
+        example: C
+        type: string
+        enumValues:
+          - A
+          - C
+          - H
+          - X
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.relationships.user.data:
+        custom: []
+        name: data.relationships.user.data
+        description: ''
+        required: false
+        example: []
+        type: object
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.relationships.user:
+        custom: []
+        name: data.relationships.user
+        description: ''
+        required: false
+        example: []
+        type: object
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.relationships:
+        custom: []
+        name: data.relationships
+        description: ''
+        required: false
+        example: []
+        type: object
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.relationships.user.data.id:
+        custom: []
+        name: data.relationships.user.data.id
+        description: ''
+        required: false
+        example: null
+        type: string
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+    cleanBodyParameters:
+      data:
+        attributes:
+          product: architecto
+          description: 'Eius et animi quos velit et.'
+          status: C
+        relationships:
+          user:
+            data: []
+    fileParameters: []
+    responses: []
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+  -
+    custom: []
+    httpMethods:
+      - GET
+    uri: api/v1/authors
+    metadata:
+      custom: []
+      groupName: Endpoints
+      groupDescription: ''
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'Display a listing of the resource.'
+      description: ''
+      authenticated: false
+      deprecated: false
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    cleanUrlParameters: []
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters: []
+    cleanBodyParameters: []
+    fileParameters: []
+    responses:
+      -
+        custom: []
+        status: 200
+        content: '{"data":[{"type":"user","id":1,"attributes":{"name":"Mr. Gino Jacobi","email":"collier.bettye@example.com","isManager":false,"emailVerifiedAt":"2026-11-03T14:12:14.000000Z","created_at":"2026-11-03T14:12:15.000000Z","updated_at":"2026-11-03T14:12:15.000000Z"},"includes":[],"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/1"}},{"type":"user","id":2,"attributes":{"name":"Ms. Kellie Bruen III","email":"djakubowski@example.net","isManager":false,"emailVerifiedAt":"2026-11-03T14:12:14.000000Z","created_at":"2026-11-03T14:12:15.000000Z","updated_at":"2026-11-03T14:12:15.000000Z"},"includes":[],"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/2"}},{"type":"user","id":3,"attributes":{"name":"Summer Okuneva","email":"mozell79@example.com","isManager":false,"emailVerifiedAt":"2026-11-03T14:12:14.000000Z","created_at":"2026-11-03T14:12:15.000000Z","updated_at":"2026-11-03T14:12:15.000000Z"},"includes":[],"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/3"}},{"type":"user","id":4,"attributes":{"name":"Brady Brakus","email":"peter22@example.org","isManager":false,"emailVerifiedAt":"2026-11-03T14:12:14.000000Z","created_at":"2026-11-03T14:12:15.000000Z","updated_at":"2026-11-03T14:12:15.000000Z"},"includes":[],"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/4"}},{"type":"user","id":5,"attributes":{"name":"Miss Maurine Lubowitz","email":"alvena61@example.net","isManager":false,"emailVerifiedAt":"2026-11-03T14:12:14.000000Z","created_at":"2026-11-03T14:12:15.000000Z","updated_at":"2026-11-03T14:12:15.000000Z"},"includes":[],"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/5"}},{"type":"user","id":6,"attributes":{"name":"Dillan Herzog","email":"ruecker.dawn@example.com","isManager":false,"emailVerifiedAt":"2026-11-03T14:12:14.000000Z","created_at":"2026-11-03T14:12:15.000000Z","updated_at":"2026-11-03T14:12:15.000000Z"},"includes":[],"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/6"}},{"type":"user","id":7,"attributes":{"name":"Dorian Grady","email":"vincenzo.ohara@example.com","isManager":false,"emailVerifiedAt":"2026-11-03T14:12:14.000000Z","created_at":"2026-11-03T14:12:15.000000Z","updated_at":"2026-11-03T14:12:15.000000Z"},"includes":[],"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/7"}},{"type":"user","id":8,"attributes":{"name":"Jacquelyn Raynor","email":"qboehm@example.org","isManager":false,"emailVerifiedAt":"2026-11-03T14:12:14.000000Z","created_at":"2026-11-03T14:12:15.000000Z","updated_at":"2026-11-03T14:12:15.000000Z"},"includes":[],"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/8"}},{"type":"user","id":9,"attributes":{"name":"Damian Lueilwitz","email":"mittie21@example.net","isManager":false,"emailVerifiedAt":"2026-11-03T14:12:14.000000Z","created_at":"2026-11-03T14:12:15.000000Z","updated_at":"2026-11-03T14:12:15.000000Z"},"includes":[],"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/9"}},{"type":"user","id":10,"attributes":{"name":"Perry Crist","email":"olga.glover@example.com","isManager":false,"emailVerifiedAt":"2026-11-03T14:12:14.000000Z","created_at":"2026-11-03T14:12:15.000000Z","updated_at":"2026-11-03T14:12:15.000000Z"},"includes":[],"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/10"}},{"type":"user","id":11,"attributes":{"name":"Noodles","email":"noodles@gmail.com","isManager":false,"emailVerifiedAt":null,"created_at":"2026-11-03T16:02:13.000000Z","updated_at":"2026-11-03T16:02:13.000000Z"},"includes":[],"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/11"}},{"type":"user","id":12,"attributes":{"name":"user1","email":"user1@gmail.com","isManager":false,"emailVerifiedAt":null,"created_at":"2026-11-06T14:21:36.000000Z","updated_at":"2026-11-06T14:21:36.000000Z"},"includes":[],"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/12"}},{"type":"user","id":13,"attributes":{"name":"Miss Chelsie Kerluke PhD","email":"greyson55@example.org","isManager":false,"emailVerifiedAt":"2026-11-06T15:35:37.000000Z","created_at":"2026-11-06T15:35:38.000000Z","updated_at":"2026-11-06T15:35:38.000000Z"},"includes":[],"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/13"}},{"type":"user","id":14,"attributes":{"name":"Glen Durgan","email":"coty20@example.com","isManager":false,"emailVerifiedAt":"2026-11-06T15:35:38.000000Z","created_at":"2026-11-06T15:35:38.000000Z","updated_at":"2026-11-06T15:35:38.000000Z"},"includes":[],"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/14"}},{"type":"user","id":15,"attributes":{"name":"Joshua Kling","email":"miguel61@example.org","isManager":false,"emailVerifiedAt":"2026-11-06T15:35:38.000000Z","created_at":"2026-11-06T15:35:38.000000Z","updated_at":"2026-11-06T15:35:38.000000Z"},"includes":[],"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/15"}}],"links":{"first":"http:\/\/localhost:8000\/api\/v1\/authors?page=1","last":"http:\/\/localhost:8000\/api\/v1\/authors?page=3","prev":null,"next":"http:\/\/localhost:8000\/api\/v1\/authors?page=2"},"meta":{"current_page":1,"from":1,"last_page":3,"links":[{"url":null,"label":"&laquo; Previous","page":null,"active":false},{"url":"http:\/\/localhost:8000\/api\/v1\/authors?page=1","label":"1","page":1,"active":true},{"url":"http:\/\/localhost:8000\/api\/v1\/authors?page=2","label":"2","page":2,"active":false},{"url":"http:\/\/localhost:8000\/api\/v1\/authors?page=3","label":"3","page":3,"active":false},{"url":"http:\/\/localhost:8000\/api\/v1\/authors?page=2","label":"Next &raquo;","page":2,"active":false}],"path":"http:\/\/localhost:8000\/api\/v1\/authors","per_page":15,"to":15,"total":32}}'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          access-control-allow-origin: '*'
+        description: null
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+  -
+    custom: []
+    httpMethods:
+      - GET
+    uri: 'api/v1/authors/{id}'
+    metadata:
+      custom: []
+      groupName: Endpoints
+      groupDescription: ''
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'Display the specified resource.'
+      description: ''
+      authenticated: false
+      deprecated: false
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      id:
+        custom: []
+        name: id
+        description: 'The ID of the author.'
+        required: true
+        example: 1
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+    cleanUrlParameters:
+      id: 1
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters: []
+    cleanBodyParameters: []
+    fileParameters: []
+    responses:
+      -
+        custom: []
+        status: 200
+        content: '{"data":{"type":"user","id":1,"attributes":{"name":"Mr. Gino Jacobi","email":"collier.bettye@example.com","isManager":false,"emailVerifiedAt":"2026-11-03T14:12:14.000000Z","created_at":"2026-11-03T14:12:15.000000Z","updated_at":"2026-11-03T14:12:15.000000Z"},"includes":[],"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/1"}}}'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          access-control-allow-origin: '*'
+        description: null
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+  -
+    custom: []
+    httpMethods:
+      - GET
+    uri: 'api/v1/users/{user_id}/products'
+    metadata:
+      custom: []
+      groupName: Endpoints
+      groupDescription: ''
+      subgroup: ''
+      subgroupDescription: ''
+      title: ''
+      description: ''
+      authenticated: false
+      deprecated: false
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      user_id:
+        custom: []
+        name: user_id
+        description: 'The ID of the user.'
+        required: true
+        example: 1
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+    cleanUrlParameters:
+      user_id: 1
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters: []
+    cleanBodyParameters: []
+    fileParameters: []
+    responses:
+      -
+        custom: []
+        status: 200
+        content: '{"data":[{"type":"product","id":13,"attributes":{"product":"dolore nihil in","status":"H","created_at":"2026-11-03T14:12:15.000000Z","updated_at":"2026-11-03T14:12:15.000000Z"},"relationships":{"author":{"data":{"type":"user","id":1},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/1"}}},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/products\/13"}},{"type":"product","id":23,"attributes":{"product":"consectetur velit doloremque","status":"H","created_at":"2026-11-03T14:12:15.000000Z","updated_at":"2026-11-03T14:12:15.000000Z"},"relationships":{"author":{"data":{"type":"user","id":1},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/1"}}},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/products\/23"}},{"type":"product","id":27,"attributes":{"product":"ex quo ipsam","status":"C","created_at":"2026-11-03T14:12:15.000000Z","updated_at":"2026-11-03T14:12:15.000000Z"},"relationships":{"author":{"data":{"type":"user","id":1},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/1"}}},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/products\/27"}},{"type":"product","id":28,"attributes":{"product":"optio et ut","status":"C","created_at":"2026-11-03T14:12:15.000000Z","updated_at":"2026-11-03T14:12:15.000000Z"},"relationships":{"author":{"data":{"type":"user","id":1},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/1"}}},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/products\/28"}},{"type":"product","id":59,"attributes":{"product":"recusandae consequatur quaerat","status":"X","created_at":"2026-11-03T14:12:15.000000Z","updated_at":"2026-11-03T14:12:15.000000Z"},"relationships":{"author":{"data":{"type":"user","id":1},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/1"}}},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/products\/59"}},{"type":"product","id":61,"attributes":{"product":"officiis quia blanditiis","status":"A","created_at":"2026-11-03T14:12:15.000000Z","updated_at":"2026-11-03T14:12:15.000000Z"},"relationships":{"author":{"data":{"type":"user","id":1},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/1"}}},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/products\/61"}},{"type":"product","id":65,"attributes":{"product":"vitae sapiente magnam","status":"X","created_at":"2026-11-03T14:12:15.000000Z","updated_at":"2026-11-03T14:12:15.000000Z"},"relationships":{"author":{"data":{"type":"user","id":1},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/1"}}},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/products\/65"}},{"type":"product","id":69,"attributes":{"product":"dolores aut distinctio","status":"H","created_at":"2026-11-03T14:12:15.000000Z","updated_at":"2026-11-03T14:12:15.000000Z"},"relationships":{"author":{"data":{"type":"user","id":1},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/1"}}},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/products\/69"}},{"type":"product","id":80,"attributes":{"product":"reprehenderit vel et","status":"H","created_at":"2026-11-03T14:12:15.000000Z","updated_at":"2026-11-03T14:12:15.000000Z"},"relationships":{"author":{"data":{"type":"user","id":1},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/1"}}},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/products\/80"}},{"type":"product","id":82,"attributes":{"product":"quibusdam quaerat vel","status":"H","created_at":"2026-11-03T14:12:15.000000Z","updated_at":"2026-11-03T14:12:15.000000Z"},"relationships":{"author":{"data":{"type":"user","id":1},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/1"}}},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/products\/82"}},{"type":"product","id":90,"attributes":{"product":"quia iste labore","status":"H","created_at":"2026-11-03T14:12:15.000000Z","updated_at":"2026-11-03T14:12:15.000000Z"},"relationships":{"author":{"data":{"type":"user","id":1},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/1"}}},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/products\/90"}},{"type":"product","id":92,"attributes":{"product":"et sed eos","status":"H","created_at":"2026-11-03T14:12:15.000000Z","updated_at":"2026-11-03T14:12:15.000000Z"},"relationships":{"author":{"data":{"type":"user","id":1},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/1"}}},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/products\/92"}},{"type":"product","id":101,"attributes":{"product":"Noodles","status":"A","created_at":"2026-11-05T14:31:35.000000Z","updated_at":"2026-11-05T14:31:35.000000Z"},"relationships":{"author":{"data":{"type":"user","id":1},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/1"}}},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/products\/101"}},{"type":"product","id":102,"attributes":{"product":"Noodleeees","status":"C","created_at":"2026-11-06T12:58:10.000000Z","updated_at":"2026-11-06T14:51:16.000000Z"},"relationships":{"author":{"data":{"type":"user","id":1},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/1"}}},"links":{"self":"http:\/\/localhost:8000\/api\/v1\/products\/102"}}],"links":{"first":"http:\/\/localhost:8000\/api\/v1\/users\/1\/products?page=1","last":"http:\/\/localhost:8000\/api\/v1\/users\/1\/products?page=1","prev":null,"next":null},"meta":{"current_page":1,"from":1,"last_page":1,"links":[{"url":null,"label":"&laquo; Previous","page":null,"active":false},{"url":"http:\/\/localhost:8000\/api\/v1\/users\/1\/products?page=1","label":"1","page":1,"active":true},{"url":null,"label":"Next &raquo;","page":null,"active":false}],"path":"http:\/\/localhost:8000\/api\/v1\/users\/1\/products","per_page":15,"to":14,"total":14}}'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          access-control-allow-origin: '*'
+        description: null
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+  -
+    custom: []
+    httpMethods:
+      - POST
+    uri: 'api/v1/users/{user_id}/products'
+    metadata:
+      custom: []
+      groupName: Endpoints
+      groupDescription: ''
+      subgroup: ''
+      subgroupDescription: ''
+      title: ''
+      description: ''
+      authenticated: false
+      deprecated: false
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      user_id:
+        custom: []
+        name: user_id
+        description: 'The ID of the user.'
+        required: true
+        example: 1
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+    cleanUrlParameters:
+      user_id: 1
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters:
+      data:
+        custom: []
+        name: data
+        description: ''
+        required: true
+        example: []
+        type: object
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.attributes:
+        custom: []
+        name: data.attributes
+        description: ''
+        required: true
+        example: []
+        type: object
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.attributes.product:
+        custom: []
+        name: data.attributes.product
+        description: ''
+        required: true
+        example: architecto
+        type: string
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.attributes.description:
+        custom: []
+        name: data.attributes.description
+        description: ''
+        required: true
+        example: 'Eius et animi quos velit et.'
+        type: string
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.attributes.status:
+        custom: []
+        name: data.attributes.status
+        description: ''
+        required: true
+        example: X
+        type: string
+        enumValues:
+          - A
+          - C
+          - H
+          - X
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      user:
+        custom: []
+        name: user
+        description: 'Must match an existing stored value.'
+        required: true
+        example: 16
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+    cleanBodyParameters:
+      data:
+        attributes:
+          product: architecto
+          description: 'Eius et animi quos velit et.'
+          status: X
+      user: 16
+    fileParameters: []
+    responses: []
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+  -
+    custom: []
+    httpMethods:
+      - DELETE
+    uri: 'api/v1/users/{user_id}/products/{id}'
+    metadata:
+      custom: []
+      groupName: Endpoints
+      groupDescription: ''
+      subgroup: ''
+      subgroupDescription: ''
+      title: ''
+      description: ''
+      authenticated: false
+      deprecated: false
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      user_id:
+        custom: []
+        name: user_id
+        description: 'The ID of the user.'
+        required: true
+        example: 1
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      id:
+        custom: []
+        name: id
+        description: 'The ID of the product.'
+        required: true
+        example: 1
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+    cleanUrlParameters:
+      user_id: 1
+      id: 1
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters: []
+    cleanBodyParameters: []
+    fileParameters: []
+    responses: []
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+  -
+    custom: []
+    httpMethods:
+      - PUT
+    uri: 'api/v1/users/{user_id}/products/{product_id}'
+    metadata:
+      custom: []
+      groupName: Endpoints
+      groupDescription: ''
+      subgroup: ''
+      subgroupDescription: ''
+      title: ''
+      description: ''
+      authenticated: false
+      deprecated: false
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      user_id:
+        custom: []
+        name: user_id
+        description: 'The ID of the user.'
+        required: true
+        example: 1
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      product_id:
+        custom: []
+        name: product_id
+        description: 'The ID of the product.'
+        required: true
+        example: 1
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+    cleanUrlParameters:
+      user_id: 1
+      product_id: 1
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters:
+      data:
+        custom: []
+        name: data
+        description: ''
+        required: true
+        example: []
+        type: object
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.attributes:
+        custom: []
+        name: data.attributes
+        description: ''
+        required: true
+        example: []
+        type: object
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.attributes.product:
+        custom: []
+        name: data.attributes.product
+        description: ''
+        required: true
+        example: architecto
+        type: string
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.attributes.description:
+        custom: []
+        name: data.attributes.description
+        description: ''
+        required: true
+        example: 'Eius et animi quos velit et.'
+        type: string
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.attributes.status:
+        custom: []
+        name: data.attributes.status
+        description: ''
+        required: true
+        example: A
+        type: string
+        enumValues:
+          - A
+          - C
+          - H
+          - X
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.relationships:
+        custom: []
+        name: data.relationships
+        description: ''
+        required: true
+        example: []
+        type: object
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.relationships.user:
+        custom: []
+        name: data.relationships.user
+        description: ''
+        required: true
+        example: []
+        type: object
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.relationships.user.data:
+        custom: []
+        name: data.relationships.user.data
+        description: ''
+        required: true
+        example: []
+        type: object
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.relationships.user.data.id:
+        custom: []
+        name: data.relationships.user.data.id
+        description: 'Must match an existing stored value.'
+        required: true
+        example: 16
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+    cleanBodyParameters:
+      data:
+        attributes:
+          product: architecto
+          description: 'Eius et animi quos velit et.'
+          status: A
+        relationships:
+          user:
+            data:
+              id: 16
+    fileParameters: []
+    responses: []
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+  -
+    custom: []
+    httpMethods:
+      - PATCH
+    uri: 'api/v1/users/{user_id}/products/{product_id}'
+    metadata:
+      custom: []
+      groupName: Endpoints
+      groupDescription: ''
+      subgroup: ''
+      subgroupDescription: ''
+      title: ''
+      description: ''
+      authenticated: false
+      deprecated: false
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      user_id:
+        custom: []
+        name: user_id
+        description: 'The ID of the user.'
+        required: true
+        example: 1
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      product_id:
+        custom: []
+        name: product_id
+        description: 'The ID of the product.'
+        required: true
+        example: 1
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+    cleanUrlParameters:
+      user_id: 1
+      product_id: 1
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters:
+      data.attributes:
+        custom: []
+        name: data.attributes
+        description: ''
+        required: false
+        example: []
+        type: object
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data:
+        custom: []
+        name: data
+        description: ''
+        required: false
+        example: []
+        type: object
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.attributes.product:
+        custom: []
+        name: data.attributes.product
+        description: ''
+        required: false
+        example: architecto
+        type: string
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.attributes.description:
+        custom: []
+        name: data.attributes.description
+        description: ''
+        required: false
+        example: 'Eius et animi quos velit et.'
+        type: string
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.attributes.status:
+        custom: []
+        name: data.attributes.status
+        description: ''
+        required: false
+        example: C
+        type: string
+        enumValues:
+          - A
+          - C
+          - H
+          - X
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.relationships.user.data:
+        custom: []
+        name: data.relationships.user.data
+        description: ''
+        required: false
+        example: []
+        type: object
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.relationships.user:
+        custom: []
+        name: data.relationships.user
+        description: ''
+        required: false
+        example: []
+        type: object
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.relationships:
+        custom: []
+        name: data.relationships
+        description: ''
+        required: false
+        example: []
+        type: object
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.relationships.user.data.id:
+        custom: []
+        name: data.relationships.user.data.id
+        description: ''
+        required: false
+        example: null
+        type: string
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+    cleanBodyParameters:
+      data:
+        attributes:
+          product: architecto
+          description: 'Eius et animi quos velit et.'
+          status: C
+        relationships:
+          user:
+            data: []
+    fileParameters: []
+    responses: []
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+  -
+    custom: []
+    httpMethods:
+      - GET
+    uri: api/v1/users
+    metadata:
+      custom: []
+      groupName: Endpoints
+      groupDescription: ''
+      subgroup: ''
+      subgroupDescription: ''
+      title: ''
+      description: ''
+      authenticated: false
+      deprecated: false
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    cleanUrlParameters: []
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters: []
+    cleanBodyParameters: []
+    fileParameters: []
+    responses:
+      -
+        custom: []
+        status: 200
+        content: '{"data":[{"type":"user","id":1,"attributes":{"name":"Mr. Gino Jacobi","email":"collier.bettye@example.com","isManager":false,"emailVerifiedAt":"2026-11-03T14:12:14.000000Z","created_at":"2026-11-03T14:12:15.000000Z","updated_at":"2026-11-03T14:12:15.000000Z"},"includes":[],"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/1"}},{"type":"user","id":2,"attributes":{"name":"Ms. Kellie Bruen III","email":"djakubowski@example.net","isManager":false,"emailVerifiedAt":"2026-11-03T14:12:14.000000Z","created_at":"2026-11-03T14:12:15.000000Z","updated_at":"2026-11-03T14:12:15.000000Z"},"includes":[],"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/2"}},{"type":"user","id":3,"attributes":{"name":"Summer Okuneva","email":"mozell79@example.com","isManager":false,"emailVerifiedAt":"2026-11-03T14:12:14.000000Z","created_at":"2026-11-03T14:12:15.000000Z","updated_at":"2026-11-03T14:12:15.000000Z"},"includes":[],"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/3"}},{"type":"user","id":4,"attributes":{"name":"Brady Brakus","email":"peter22@example.org","isManager":false,"emailVerifiedAt":"2026-11-03T14:12:14.000000Z","created_at":"2026-11-03T14:12:15.000000Z","updated_at":"2026-11-03T14:12:15.000000Z"},"includes":[],"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/4"}},{"type":"user","id":5,"attributes":{"name":"Miss Maurine Lubowitz","email":"alvena61@example.net","isManager":false,"emailVerifiedAt":"2026-11-03T14:12:14.000000Z","created_at":"2026-11-03T14:12:15.000000Z","updated_at":"2026-11-03T14:12:15.000000Z"},"includes":[],"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/5"}},{"type":"user","id":6,"attributes":{"name":"Dillan Herzog","email":"ruecker.dawn@example.com","isManager":false,"emailVerifiedAt":"2026-11-03T14:12:14.000000Z","created_at":"2026-11-03T14:12:15.000000Z","updated_at":"2026-11-03T14:12:15.000000Z"},"includes":[],"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/6"}},{"type":"user","id":7,"attributes":{"name":"Dorian Grady","email":"vincenzo.ohara@example.com","isManager":false,"emailVerifiedAt":"2026-11-03T14:12:14.000000Z","created_at":"2026-11-03T14:12:15.000000Z","updated_at":"2026-11-03T14:12:15.000000Z"},"includes":[],"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/7"}},{"type":"user","id":8,"attributes":{"name":"Jacquelyn Raynor","email":"qboehm@example.org","isManager":false,"emailVerifiedAt":"2026-11-03T14:12:14.000000Z","created_at":"2026-11-03T14:12:15.000000Z","updated_at":"2026-11-03T14:12:15.000000Z"},"includes":[],"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/8"}},{"type":"user","id":9,"attributes":{"name":"Damian Lueilwitz","email":"mittie21@example.net","isManager":false,"emailVerifiedAt":"2026-11-03T14:12:14.000000Z","created_at":"2026-11-03T14:12:15.000000Z","updated_at":"2026-11-03T14:12:15.000000Z"},"includes":[],"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/9"}},{"type":"user","id":10,"attributes":{"name":"Perry Crist","email":"olga.glover@example.com","isManager":false,"emailVerifiedAt":"2026-11-03T14:12:14.000000Z","created_at":"2026-11-03T14:12:15.000000Z","updated_at":"2026-11-03T14:12:15.000000Z"},"includes":[],"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/10"}},{"type":"user","id":11,"attributes":{"name":"Noodles","email":"noodles@gmail.com","isManager":false,"emailVerifiedAt":null,"created_at":"2026-11-03T16:02:13.000000Z","updated_at":"2026-11-03T16:02:13.000000Z"},"includes":[],"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/11"}},{"type":"user","id":12,"attributes":{"name":"user1","email":"user1@gmail.com","isManager":false,"emailVerifiedAt":null,"created_at":"2026-11-06T14:21:36.000000Z","updated_at":"2026-11-06T14:21:36.000000Z"},"includes":[],"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/12"}},{"type":"user","id":13,"attributes":{"name":"Miss Chelsie Kerluke PhD","email":"greyson55@example.org","isManager":false,"emailVerifiedAt":"2026-11-06T15:35:37.000000Z","created_at":"2026-11-06T15:35:38.000000Z","updated_at":"2026-11-06T15:35:38.000000Z"},"includes":[],"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/13"}},{"type":"user","id":14,"attributes":{"name":"Glen Durgan","email":"coty20@example.com","isManager":false,"emailVerifiedAt":"2026-11-06T15:35:38.000000Z","created_at":"2026-11-06T15:35:38.000000Z","updated_at":"2026-11-06T15:35:38.000000Z"},"includes":[],"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/14"}},{"type":"user","id":15,"attributes":{"name":"Joshua Kling","email":"miguel61@example.org","isManager":false,"emailVerifiedAt":"2026-11-06T15:35:38.000000Z","created_at":"2026-11-06T15:35:38.000000Z","updated_at":"2026-11-06T15:35:38.000000Z"},"includes":[],"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/15"}}],"links":{"first":"http:\/\/localhost:8000\/api\/v1\/users?page=1","last":"http:\/\/localhost:8000\/api\/v1\/users?page=3","prev":null,"next":"http:\/\/localhost:8000\/api\/v1\/users?page=2"},"meta":{"current_page":1,"from":1,"last_page":3,"links":[{"url":null,"label":"&laquo; Previous","page":null,"active":false},{"url":"http:\/\/localhost:8000\/api\/v1\/users?page=1","label":"1","page":1,"active":true},{"url":"http:\/\/localhost:8000\/api\/v1\/users?page=2","label":"2","page":2,"active":false},{"url":"http:\/\/localhost:8000\/api\/v1\/users?page=3","label":"3","page":3,"active":false},{"url":"http:\/\/localhost:8000\/api\/v1\/users?page=2","label":"Next &raquo;","page":2,"active":false}],"path":"http:\/\/localhost:8000\/api\/v1\/users","per_page":15,"to":15,"total":33}}'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          access-control-allow-origin: '*'
+        description: null
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+  -
+    custom: []
+    httpMethods:
+      - POST
+    uri: api/v1/users
+    metadata:
+      custom: []
+      groupName: Endpoints
+      groupDescription: ''
+      subgroup: ''
+      subgroupDescription: ''
+      title: ''
+      description: ''
+      authenticated: false
+      deprecated: false
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    cleanUrlParameters: []
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters:
+      data:
+        custom: []
+        name: data
+        description: ''
+        required: true
+        example: []
+        type: object
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.attributes:
+        custom: []
+        name: data.attributes
+        description: ''
+        required: true
+        example: []
+        type: object
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.attributes.name:
+        custom: []
+        name: data.attributes.name
+        description: ''
+        required: true
+        example: architecto
+        type: string
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.attributes.email:
+        custom: []
+        name: data.attributes.email
+        description: 'Must be a valid email address.'
+        required: true
+        example: zbailey@example.net
+        type: string
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.attributes.isManager:
+        custom: []
+        name: data.attributes.isManager
+        description: ''
+        required: true
+        example: false
+        type: boolean
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.attributes.password:
+        custom: []
+        name: data.attributes.password
+        description: 'Must be at least 8 characters.'
+        required: true
+        example: '-0pBNvYgxw'
+        type: string
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+    cleanBodyParameters:
+      data:
+        attributes:
+          name: architecto
+          email: zbailey@example.net
+          isManager: false
+          password: '-0pBNvYgxw'
+    fileParameters: []
+    responses: []
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+  -
+    custom: []
+    httpMethods:
+      - GET
+    uri: 'api/v1/users/{id}'
+    metadata:
+      custom: []
+      groupName: Endpoints
+      groupDescription: ''
+      subgroup: ''
+      subgroupDescription: ''
+      title: ''
+      description: ''
+      authenticated: false
+      deprecated: false
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      id:
+        custom: []
+        name: id
+        description: 'The ID of the user.'
+        required: true
+        example: 1
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+    cleanUrlParameters:
+      id: 1
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters: []
+    cleanBodyParameters: []
+    fileParameters: []
+    responses:
+      -
+        custom: []
+        status: 200
+        content: '{"data":{"type":"user","id":1,"attributes":{"name":"Mr. Gino Jacobi","email":"collier.bettye@example.com","isManager":false,"emailVerifiedAt":"2026-11-03T14:12:14.000000Z","created_at":"2026-11-03T14:12:15.000000Z","updated_at":"2026-11-03T14:12:15.000000Z"},"includes":[],"links":{"self":"http:\/\/localhost:8000\/api\/v1\/authors\/1"}}}'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          access-control-allow-origin: '*'
+        description: null
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+  -
+    custom: []
+    httpMethods:
+      - DELETE
+    uri: 'api/v1/users/{id}'
+    metadata:
+      custom: []
+      groupName: Endpoints
+      groupDescription: ''
+      subgroup: ''
+      subgroupDescription: ''
+      title: ''
+      description: ''
+      authenticated: false
+      deprecated: false
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      id:
+        custom: []
+        name: id
+        description: 'The ID of the user.'
+        required: true
+        example: 1
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+    cleanUrlParameters:
+      id: 1
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters: []
+    cleanBodyParameters: []
+    fileParameters: []
+    responses: []
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+  -
+    custom: []
+    httpMethods:
+      - PUT
+    uri: 'api/v1/users/{user_id}'
+    metadata:
+      custom: []
+      groupName: Endpoints
+      groupDescription: ''
+      subgroup: ''
+      subgroupDescription: ''
+      title: ''
+      description: ''
+      authenticated: false
+      deprecated: false
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      user_id:
+        custom: []
+        name: user_id
+        description: 'The ID of the user.'
+        required: true
+        example: 1
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+    cleanUrlParameters:
+      user_id: 1
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters:
+      data:
+        custom: []
+        name: data
+        description: ''
+        required: true
+        example: []
+        type: object
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.attributes:
+        custom: []
+        name: data.attributes
+        description: ''
+        required: true
+        example: []
+        type: object
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.attributes.name:
+        custom: []
+        name: data.attributes.name
+        description: ''
+        required: true
+        example: architecto
+        type: string
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.attribute:
+        custom: []
+        name: data.attribute
+        description: ''
+        required: false
+        example: []
+        type: object
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.attribute.email:
+        custom: []
+        name: data.attribute.email
+        description: ''
+        required: true
+        example: gbailey@example.net
+        type: string
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.attributes.isManager:
+        custom: []
+        name: data.attributes.isManager
+        description: ''
+        required: true
+        example: true
+        type: boolean
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.attributes.password:
+        custom: []
+        name: data.attributes.password
+        description: 'Must be at least 8 characters.'
+        required: true
+        example: '+-0pBNvYgxwmi/#iw'
+        type: string
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+    cleanBodyParameters:
+      data:
+        attributes:
+          name: architecto
+          isManager: true
+          password: '+-0pBNvYgxwmi/#iw'
+        attribute:
+          email: gbailey@example.net
+    fileParameters: []
+    responses: []
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+  -
+    custom: []
+    httpMethods:
+      - PATCH
+    uri: 'api/v1/users/{user_id}'
+    metadata:
+      custom: []
+      groupName: Endpoints
+      groupDescription: ''
+      subgroup: ''
+      subgroupDescription: ''
+      title: ''
+      description: ''
+      authenticated: false
+      deprecated: false
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      user_id:
+        custom: []
+        name: user_id
+        description: 'The ID of the user.'
+        required: true
+        example: 1
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+    cleanUrlParameters:
+      user_id: 1
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters:
+      data.attributes:
+        custom: []
+        name: data.attributes
+        description: ''
+        required: false
+        example: []
+        type: object
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data:
+        custom: []
+        name: data
+        description: ''
+        required: false
+        example: []
+        type: object
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.attributes.name:
+        custom: []
+        name: data.attributes.name
+        description: ''
+        required: false
+        example: architecto
+        type: string
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.attribute:
+        custom: []
+        name: data.attribute
+        description: ''
+        required: false
+        example: []
+        type: object
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.attribute.email:
+        custom: []
+        name: data.attribute.email
+        description: 'Must be a valid email address.'
+        required: false
+        example: zbailey@example.net
+        type: string
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.attributes.isManager:
+        custom: []
+        name: data.attributes.isManager
+        description: ''
+        required: false
+        example: true
+        type: boolean
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      data.attributes.password:
+        custom: []
+        name: data.attributes.password
+        description: 'Must be at least 8 characters.'
+        required: false
+        example: '-0pBNvYgxw'
+        type: string
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+    cleanBodyParameters:
+      data:
+        attributes:
+          name: architecto
+          isManager: true
+          password: '-0pBNvYgxw'
+        attribute:
+          email: zbailey@example.net
+    fileParameters: []
+    responses: []
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null

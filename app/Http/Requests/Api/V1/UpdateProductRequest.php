@@ -20,7 +20,7 @@ class UpdateProductRequest extends BaseProductRequest
      *
      * @return array<string, ValidationRule|array<mixed>|string>
      */
-    public function rules()
+    public function rules(): array
     {
         $rules =  [
             'data.attributes.product' => ['sometimes', 'string'],
@@ -29,9 +29,11 @@ class UpdateProductRequest extends BaseProductRequest
             'data.relationships.user.data.id' => 'prohibited'
         ];
 
-        if($this->user()->tokenCan(Abilities::UpdateProduct))
+        if($this->user()?->tokenCan(Abilities::UpdateProduct))
         {
             $rules['data.relationships.user.data.id'] = ['sometimes', 'integer', 'exists:users,id'];
         }
+
+        return $rules;
     }
 }

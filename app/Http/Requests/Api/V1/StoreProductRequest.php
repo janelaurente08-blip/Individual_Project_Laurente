@@ -32,10 +32,10 @@ class StoreProductRequest extends BaseProductRequest
             'data.attributes.product' => ['required', 'string'],
             'data.attributes.description' => ['required', 'string'],
             'data.attributes.status' => ['required', 'string', 'in:A,C,H,X'],
-            $userIdAttr => $userRule.'size:'.$user->id
+            $userIdAttr => $user ? $userRule.'|size:'.$user->id : $userRule
         ];
 
-        if($user->tokenCan(Abilities::CreateProduct))
+        if($user?->tokenCan(Abilities::CreateProduct))
         {
             $rules[$userIdAttr] = $userRule;
         }
@@ -52,4 +52,39 @@ class StoreProductRequest extends BaseProductRequest
             ]);
         }
     }
+
+    // public function bodyParameters(): array
+    // {
+    //     $documentation = [
+    //         'data.attributes.product' => [
+    //             'description' => 'The product name',
+    //             'example' => 'Wireless headphone'
+    //         ],
+    //         'data.attributes.description' => [
+    //             'description' => 'The product description',
+    //             'example' => 'Over-ear noise cancelling headphones'
+    //         ],
+    //         'data.attributes.status' => [
+    //             'description' => 'The status: A, C, H or X',
+    //             'example' => 'A'
+    //         ]
+    //     ];
+
+    //     if($this->routeIs('products.store'))
+    //     {
+    //         $documentation['data.relationship.user.data.id'] = [
+    //             'description' => 'The id of the author assigned to the product.',
+    //             'example' => 1
+    //         ];
+    //     }
+    //     else
+    //     {
+    //         $documentation['user'] = [
+    //             'description' => 'The author id. It is taken from the URL, so repeat the {user} path value.' ,
+    //             'example' => 1
+    //         ];
+    //     }
+
+    //     return $documentation;
+    // }
 }
