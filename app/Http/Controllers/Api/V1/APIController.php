@@ -28,9 +28,9 @@ class APIController extends Controller
             $this->authorize($ability, $target);
             return true;
         } catch (AuthorizationException $e) {
-            return $e->getMessage();
+            return false;
+            // return $e->getMessage();
         }
-
         
     }
 }
