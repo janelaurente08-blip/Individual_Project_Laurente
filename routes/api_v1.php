@@ -4,6 +4,7 @@ use App\Http\Controllers\Api\V1\ProductController;
 use App\Http\Controllers\Api\V1\AuthController;
 use App\Http\Controllers\Api\V1\AuthorsController;
 use App\Http\Controllers\Api\V1\UserProductsController;
+use App\Http\Controllers\Api\V1\UserController;
 use Illuminate\Support\Facades\Route;
 
 Route::prefix('auth')->group(function () {
@@ -27,4 +28,6 @@ Route::apiResource('users.products', UserProductsController::class)->only(['inde
 Route::put('users/{user}/products/{product}', [UserProductsController::class, 'replace'])->scopeBindings();
 Route::patch('users/{user}/products/{product}', [UserProductsController::class, 'update'])->scopeBindings();
 
-
+Route::apiResource('users', UserController::class)->except('update');
+Route::put('users/{user}', [UserController::class, 'replace']);
+Route::patch('users/{user}', [UserController::class, 'update']);

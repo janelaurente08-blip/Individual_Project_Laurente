@@ -20,7 +20,7 @@ class UpdateProductRequest extends BaseProductRequest
      *
      * @return array<string, ValidationRule|array<mixed>|string>
      */
-    public function rules(): array
+    public function rules()
     {
         $rules =  [
             'data.attributes.product' => ['sometimes', 'string'],
